@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tflite
+/saved_model/
+/.ipynb_checkpoints/
+.env
+.vscode/
